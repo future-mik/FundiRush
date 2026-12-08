@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">FundiRush — Hands protecting energy</title>
+  <desc id="desc">A pair of sculpted metallic hands curve together to protect a battery symbol with a lightning bolt.</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f1f1"/>
+      <stop offset=".22" stop-color="#858585"/>
+      <stop offset=".42" stop-color="#d8d8d8"/>
+      <stop offset=".62" stop-color="#666666"/>
+      <stop offset=".82" stop-color="#c8c8c8"/>
+      <stop offset="1" stop-color="#777777"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eeeeee"/>
+      <stop offset=".5" stop-color="#777777"/>
+      <stop offset="1" stop-color="#bdbdbd"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f4f4"/>
+      <stop offset="1" stop-color="#888888"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left hand: palm and fingers rising to meet the right hand -->
+  <path d="M245 78
+    C232 61 216 63 207 82
+    L169 148
+    C157 168 146 188 135 210
+    C126 229 119 247 119 267
+    L117 337
+    C116 363 125 384 143 400
+    C157 413 174 423 190 435
+    L209 476
+    Q214 489 230 489
+    L282 489
+    C298 489 309 481 312 467
+    L322 431
+    C339 417 357 401 369 382
+    C381 363 387 341 383 320
+    C380 302 369 291 355 290
+    C342 289 330 299 322 313
+    L305 342
+    C295 356 280 365 263 365
+    L225 365
+    C208 365 195 354 187 338
+    C178 320 177 298 179 278
+    L187 222
+    C190 205 200 192 212 177
+    L250 127
+    C262 110 259 91 245 78 Z"
+    fill="url(#silver)" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Right hand, mirrored sculptural contour -->
+  <path d="M267 78
+    C280 61 296 63 305 82
+    L343 148
+    C355 168 366 188 377 210
+    C386 229 393 247 393 267
+    L395 337
+    C396 363 387 384 369 400
+    C355 413 338 423 322 435
+    L303 476
+    Q298 489 282 489
+    L256 489
+    L256 365
+    L287 365
+    C304 365 317 354 325 338
+    C334 320 335 298 333 278
+    L325 222
+    C322 205 312 192 300 177
+    L262 127
+    C250 110 253 91 267 78 Z"
+    fill="url(#silver)" stroke="#555" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Joined fingertips and upper inner contours -->
+  <path d="M245 78 C250 96 247 111 235 129 M267 78 C262 96 265 111 277 129"
+    fill="none" stroke="#f0f0f0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M184 211 C201 221 217 225 235 221 M328 211 C311 221 295 225 277 221"
+    fill="none" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+  <path d="M132 270 C151 278 166 278 181 269 M380 270 C361 278 346 278 331 269"
+    fill="none" stroke="#eeeeee" stroke-width="4" stroke-linecap="round"/>
+  <path d="M133 329 C150 341 166 343 183 336 M379 329 C362 341 346 343 329 336"
+    fill="none" stroke="#555" stroke-width="4" stroke-linecap="round"/>
+  <path d="M151 389 C177 405 201 416 226 421 M361 389 C335 405 311 416 286 421"
+    fill="none" stroke="#eeeeee" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Sculpted palm creases -->
+  <g fill="none" stroke="#555" stroke-width="4" stroke-linecap="round" opacity=".9">
+    <path d="M153 239 Q169 247 181 241 M145 253 Q164 262 180 255"/>
+    <path d="M359 239 Q343 247 331 241 M367 253 Q348 262 332 255"/>
+    <path d="M153 357 Q170 365 188 358 M359 357 Q342 365 324 358"/>
+    <path d="M176 421 Q196 433 214 437 M336 421 Q316 433 298 437"/>
+    <path d="M205 156 Q218 166 230 169 M307 156 Q294 166 282 169"/>
+  </g>
+
+  <!-- Protected battery -->
+  <rect x="205" y="174" width="102" height="173" rx="9"
+        fill="none" stroke="url(#edge)" stroke-width="11"/>
+  <path d="M238 174 V162 Q238 156 245 156 H267 Q274 156 274 162 V174"
+        fill="none" stroke="url(#edge)" stroke-width="10" stroke-linecap="round"/>
+  <rect x="218" y="188" width="76" height="145" rx="3"
+        fill="none" stroke="#777" stroke-width="3"/>
+
+  <!-- Lightning bolt -->
+  <path d="M265 203 L225 268 H253 L243 317 L289 249 H260 Z"
+        fill="url(#bolt)" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Lower protective arc -->
+  <path d="M179 359 Q256 414 333 359"
+        fill="none" stroke="url(#edge)" stroke-width="13" stroke-linecap="round"/>
+</svg>
